@@ -2,8 +2,18 @@
 
 ### Cómo crear e iniciar un ambiente virtual creado
 
+#### Windows
+
 - `python -m venv validador-bootcamps`
 - `validador-bootcamps\Scripts\activate`
+
+### Linux
+
+### Cómo instalar scrapy añadirlo a las dependencias
+
+- `pip install scrapy`
+- `pip freeze > requirements.txt`
+
 
 ## Jest
 
