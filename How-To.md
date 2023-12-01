@@ -6,6 +6,7 @@
 
 - `python -m venv validador-bootcamps`
 - `validador-bootcamps\Scripts\activate`
+- para salir `deactivate`
 
 ### Linux
 
