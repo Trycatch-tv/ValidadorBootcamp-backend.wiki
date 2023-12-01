@@ -1,3 +1,10 @@
+## Scrapy
+
+### Cómo crear e iniciar un ambiente virtual creado
+
+- `python -m venv validador-bootcamps`
+- `validador-bootcamps\Scripts\activate`
+
 ## Jest
 
 ### Ejecución
