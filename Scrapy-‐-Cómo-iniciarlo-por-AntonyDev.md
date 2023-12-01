@@ -77,3 +77,17 @@ scrapy crawl bootcamp_reviews
 
 
 Ahora tienes que cambiar TARGET_URL en settings.py para que todo tenga exito
+
+ahora tienes que añadir eso a tu .gitignore:
+
+# Scrapy
+
+__pycache__
+
+scrapy/*
+
+!scrapy/bootcamp_reviews
+
+!scrapy/bootcamp_reviews.json
+
+!
