@@ -1,6 +1,6 @@
 ## Jest
 
-### Ejecución:
+### Ejecución
 
 - Para ejecutar todos los tests en el directorio actual:
 `jest`
