@@ -1,6 +1,5 @@
 ## ToDO
 
-- [ ] Crear las relaciones para los modelos en las entities
 - [ ] Se deja pendiente la tabla badgesBootcamp por crear ya que esta se agregará usando las relaciones entre las entities bootcamp y badge
 - [ ] Pendiente implementar autenticación y autorización en las rutas del backend y aplicar restricciones.
 - [ ] Implementar la abstracción de Axios en los clientes 
